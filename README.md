@@ -1,3 +1,5 @@
+[![Terraform CI](https://github.com/akshayraj1798/terraform-secure-cloud-baseline/actions/workflows/terraform-ci.yml/badge.svg)](https://github.com/akshayraj1798/terraform-secure-cloud-baseline/actions/workflows/terraform-ci.yml)
+
 # Terraform Secure Cloud Baseline
 
 Reusable Terraform modules for provisioning a hardened AWS network and private Linux compute baseline with least-privilege IAM, IMDSv2 enforcement, encrypted root volumes, and automated CI validation.
